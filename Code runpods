@@ -1,0 +1,40 @@
+
+===============================
+Guide PiscineCam – Réouverture RunPod
+===============================
+
+1. Ouvrir RunPod
+   - Aller dans "My Pods"
+   - Démarrer le pod PiscineCam8 (ou un autre)
+
+2. Ouvrir le Web Terminal
+   - Cliquer sur "Web Terminal"
+
+3. Recréer le fichier main.py
+   - Dans le terminal, taper :
+     nano main.py
+
+4. Coller le code dans nano
+   (coller le code suivant)
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def root():
+    return {"status": "OK", "message": "PiscineCam8 API is running"}
+
+5. Sauvegarder le fichier dans nano
+   - CTRL + O   (lettre O)
+   - ENTER
+   - CTRL + X
+
+6. Lancer l’API FastAPI
+   - Dans le terminal, taper :
+     python3.10 -m uvicorn main:app --host 0.0.0.0 --port 8000
+
+7. Tester l’API
+   - Ouvrir le lien RunPod (port 8000)
+   - Vérifier que le message apparaît :
+     {"status": "OK", "message": "PiscineCam8 API is running"}
