@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Couleurs principales PiscineCam -->
+    <color name="blue_piscine_light">#66AFFF</color>
+    <color name="blue_piscine">#0A84FF</color>      <!-- Bleu principal -->
+    <color name="blue_piscine_dark">#0066CC</color>
+
+    <!-- Couleurs de base -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>
